@@ -12,3 +12,6 @@ button:hover{transform:translateY(-3px);box-shadow:0 0 20px #ff6fb5}
 h1{font:400 clamp(52px,11vw,140px) 'Great Vibes',cursive;color:#ffe7a8;text-shadow:0 0 20px #ffb830,0 0 60px #ff4fa0}#year{font:600 34px Outfit;letter-spacing:12px}
 #box{position:fixed;inset:0;display:none;place-items:center;background:#05061be6;z-index:5;cursor:zoom-out}#box img{max-width:90%;max-height:88%;border-radius:18px;border:3px solid #ffd98a;box-shadow:0 0 60px #ff6fb5}
 @media(max-width:900px){nav{grid-template-columns:repeat(4,1fr);width:96%}button{font-size:11px;padding:9px 4px}#pad button{bottom:130px}#pad [data-k=w],#pad [data-k=q]{bottom:178px}}
+header,nav{background:#1b1038b3}button{background:#3a2160cc}#pad button{background:#3a2160cc}
+#title{position:fixed;top:92px;width:100%;text-align:center;pointer-events:none;z-index:1;color:#ffe7a8;text-shadow:0 0 18px #ff5fae,0 2px 6px #000}
+#title b{display:block;font:600 34px Outfit;letter-spacing:6px}#title span{font:400 34px 'Great Vibes',cursive}
