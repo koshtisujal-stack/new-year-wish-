@@ -1,0 +1,14 @@
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#070920;font-family:Outfit,sans-serif;color:#fff}
+canvas{position:fixed;inset:0;touch-action:none}
+header,nav,#pad button{position:fixed;z-index:2}
+header,nav{left:50%;transform:translateX(-50%);background:#ffffff14;border:1px solid #ffffff30;backdrop-filter:blur(14px);border-radius:24px}
+header{top:max(10px,env(safe-area-inset-top));padding:8px 28px;text-align:center;white-space:nowrap}#time{font:600 28px Outfit;font-variant-numeric:tabular-nums}#count{font-size:13px;color:#ffd98a}
+nav{bottom:max(10px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(8,auto);gap:6px;padding:8px}
+button{font:600 13px Outfit;color:#fff;background:#ffffff18;border:1px solid #ffffff33;border-radius:16px;padding:10px 12px;cursor:pointer;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 0 20px #ff6fb5}
+#pad button{width:44px;height:44px;bottom:110px;touch-action:none;user-select:none}
+[data-k=a]{left:12px}[data-k=s]{left:60px}[data-k=d]{left:108px}#pad [data-k=w]{left:60px;bottom:158px}#pad [data-k=q]{right:12px;bottom:158px}[data-k=e]{right:12px}
+#hny{position:fixed;top:17%;width:100%;text-align:center;pointer-events:none;opacity:0;z-index:1}
+h1{font:400 clamp(52px,11vw,140px) 'Great Vibes',cursive;color:#ffe7a8;text-shadow:0 0 20px #ffb830,0 0 60px #ff4fa0}#year{font:600 34px Outfit;letter-spacing:12px}
+#box{position:fixed;inset:0;display:none;place-items:center;background:#05061be6;z-index:5;cursor:zoom-out}#box img{max-width:90%;max-height:88%;border-radius:18px;border:3px solid #ffd98a;box-shadow:0 0 60px #ff6fb5}
+@media(max-width:900px){nav{grid-template-columns:repeat(4,1fr);width:96%}button{font-size:11px;padding:9px 4px}#pad button{bottom:130px}#pad [data-k=w],#pad [data-k=q]{bottom:178px}}
